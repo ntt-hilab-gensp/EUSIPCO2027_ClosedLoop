@@ -32,45 +32,48 @@
     .skip:focus { transform: translateY(0); }
     .masthead { border-top: 5px solid var(--accent-dark); border-bottom: 1px solid var(--border);
       background: linear-gradient(135deg, #fff 15%, #f1f5fc); }
-    .masthead-inner { padding-block: clamp(42px, 7vw, 89px) clamp(30px, 5vw, 62px); }
+    .masthead-inner { padding-block: clamp(28px, 4.2vw, 54px) clamp(24px, 3.2vw, 38px); }
     h1, h2, h3, h4, p { margin: 0; }
-    h1 { max-width: 950px; font: 600 clamp(2.5rem, 6vw, 4.85rem)/1.03 var(--serif);
+    h1 { max-width: 950px; font: 600 clamp(2.05rem, 4.4vw, 3.55rem)/1.08 var(--serif);
       letter-spacing: -0.045em; text-wrap: balance; }
     h1 span { display: block; margin-top: 0.62rem; color: var(--accent-dark);
-      font: 400 clamp(1.35rem, 3vw, 2rem)/1.23 var(--serif); letter-spacing: -0.021em; }
-    .byline { margin-top: 1.5rem; font-weight: 650; }
+      font: 400 clamp(1.15rem, 2.3vw, 1.65rem)/1.25 var(--serif); letter-spacing: -0.021em; }
+    .byline { margin-top: 1rem; font-weight: 650; }
     .affiliations { margin-top: 0.15rem; color: var(--muted); font-size: 0.94rem; }
-    .page-nav { margin-top: clamp(24px, 4vw, 42px); display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .page-nav { margin-top: clamp(18px, 2.5vw, 28px); display: flex; flex-wrap: wrap; gap: 0.6rem; }
     .page-nav a { display: inline-flex; min-height: 42px; align-items: center; padding: 0.34rem 0.85rem;
       border: 1px solid #cbd7ec; border-radius: 999px; background: #fff; font-weight: 650;
       color: var(--accent-dark); text-decoration: none; font-size: 0.94rem; }
     .page-nav a:hover { background: #e5edfc; }
-    main { padding-block: clamp(34px, 6vw, 70px); }
+    main { padding-block: clamp(26px, 4vw, 46px); }
     h2 { font: 600 clamp(2rem, 4vw, 3.15rem)/1.08 var(--serif); letter-spacing: -0.035em; }
     .intro { margin-top: 0.72rem; max-width: 69ch; color: var(--muted); }
     .draft { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 0.65rem;
       margin-top: 1.25rem; padding: 0.65rem 0.95rem; border-left: 3px solid #987047;
       background: #fcf8ee; color: #60441e; border-radius: 0 8px 8px 0; font-size: 0.93rem; }
-    .model-section { margin-top: clamp(34px, 6vw, 60px); scroll-margin-top: 1.4rem; }
+    .model-section { margin-top: clamp(30px, 4vw, 48px); scroll-margin-top: 1.4rem; }
     .model-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
       padding-bottom: 0.66rem; border-bottom: 2px solid #254170; }
     .model-heading h3 { font: 600 clamp(1.6rem, 3vw, 2.35rem)/1.1 var(--serif); letter-spacing: -0.028em; }
     .model-heading a { font-size: 0.9rem; font-weight: 650; white-space: nowrap; }
     .example { padding: 1.35rem 0 1.6rem; border-bottom: 1px solid var(--border); }
-    .example-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 26%);
+    .example-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 27%);
       align-items: center; gap: 0.85rem; }
     .caption { padding-right: clamp(0px, 1.2vw, 13px); }
     .takes { margin-top: 1rem; }
     .takes-label { margin-bottom: 0.4rem; color: var(--muted); font-size: 0.9rem; font-weight: 650; }
-    .takes-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.65rem; }
+    .takes-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.65rem; }
     .take-stage { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
     .arm-key { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; padding: 0; margin: 0.8rem 0 0;
       list-style: none; color: var(--muted); font-size: 0.92rem; }
     .arm-key strong { color: var(--ink); margin-right: 0.3rem; }
     .caption h4 { margin-bottom: 0.36rem; font-size: 1.05rem; font-weight: 700; }
-    .caption p { max-width: 65ch; color: var(--muted); }
+    .caption p { max-width: 85ch; color: var(--muted); }
+    .caption .caption-label { margin-bottom: 0.23rem; color: var(--accent-dark);
+      font-size: 0.77rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; }
     .audio-slot { width: 100%; min-width: 0; margin: 0; padding: 0.72rem 0.66rem 0.64rem;
       background: var(--wash); border: 1px solid var(--border); border-radius: var(--radius); }
+    .audio-slot.baseline { background: #f3f4f6; border-color: #d3d8e0; }
     .audio-slot.synthesized { background: #edf3ff; border-color: #d3dff5; }
     .audio-slot figcaption { display: flex; justify-content: space-between; gap: 0.35rem;
       margin: 0 0.2rem 0.3rem; font-size: 0.875rem; font-weight: 700; }
@@ -94,20 +97,21 @@
     footer { border-top: 1px solid var(--border); padding-block: 1.4rem 2.2rem; }
     .footer-inner { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.55rem; }
     footer a { font-size: 0.92rem; }
-    @media (max-width: 820px) {
-      .takes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .caption { padding-right: 0; }
+    @media (max-width: 1120px) {
+      .takes-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
-    @media (max-width: 600px) {
+    @media (max-width: 760px) {
+      .takes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .example-intro { grid-template-columns: 1fr; }
-      .example-intro .original { max-width: 320px; }
+      .caption { padding-right: 0; }
+      .example-intro .original { max-width: 360px; }
     }
     @media (max-width: 440px) {
       .audio-slot { padding-inline: 0.48rem; }
       .model-heading { align-items: center; }
       .page-nav a { font-size: 0.875rem; padding-inline: 0.71rem; }
     }
-    @media (max-width: 374px) {
+    @media (max-width: 480px) {
       .takes-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -137,150 +141,81 @@
     <section id="samples" aria-labelledby="samples-title">
       <h2 id="samples-title">Speech samples</h2>
       <p class="intro">Each example shows the target delivery caption, the original EXPRESSO
-        recording, and the final take selected under each directing condition.</p>
+        recording, the baseline synthesis (R0), and the final take selected under each directing condition.</p>
       <ul class="arm-key" aria-label="Directing conditions">
+        <li><strong>R0</strong> Baseline synthesis</li>
         <li><strong>A</strong> Base condition</li>
         <li><strong>B</strong> Auxiliary feedback</li>
         <li><strong>C</strong> Model-specific guide</li>
         <li><strong>D</strong> Auxiliary feedback and guide</li>
       </ul>
-      <p class="draft"><strong>Draft preview.</strong> Audio files are pending.</p>
-      
+    
     <section class="model-section" id="breeze" aria-labelledby="breeze-name">
       <div class="model-heading">
         <h3 id="breeze-name">Breeze TTS 2</h3>
         <a href="#guide-breeze">View guide</a>
       </div>
       <div class="examples">
-      <article class="example" aria-labelledby="ufbfce2d925d6e48ea2">
+      
+      <article class="example" aria-labelledby="breeze-uc7fcae13952ed298e1">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="ufbfce2d925d6e48ea2">Hushed confession</h4>
-          <p>A young adult female voice delivers a slow, breathy, and hushed monologue with a confessional tone, conveying intimacy and subtle emotional intensity through soft volume and deliberate pacing.</p>
+            <h4 id="breeze-uc7fcae13952ed298e1">Incredulous questioning</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A young adult female voice, high-pitched and bright, delivers a fast-paced, fluent monologue with clear articulation and a questioning, dismissive tone. The speech is marked by a sense of incredulity and exasperation, conveyed through a slightly rushed rhythm and a thin vocal texture. The volume remains at a normal conversational level, but the energy is heightened, reflecting an expressive and opinionated personality. The accent is American English, and the overall delivery is direct and emotionally charged without resorting to whispering or extreme dynamics.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1/Original.wav" aria-label="Original recording for Incredulous questioning"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/ufbfce2d925d6e48ea2.wav"
-                   aria-label="Original recording for Hushed confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Hushed confession">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Incredulous questioning">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/ufbfce2d925d6e48ea2-a-r1a.wav"
-                   aria-label="Arm A for Hushed confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/ufbfce2d925d6e48ea2-b-r2.wav"
-                   aria-label="Arm B for Hushed confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/ufbfce2d925d6e48ea2-c-r1a.wav"
-                   aria-label="Arm C for Hushed confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/ufbfce2d925d6e48ea2-d-r2.wav"
-                   aria-label="Arm D for Hushed confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1/R0.wav" aria-label="Baseline (R0) for Incredulous questioning"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1/A.wav" aria-label="Arm A for Incredulous questioning"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1/B.wav" aria-label="Arm B for Incredulous questioning"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1/C.wav" aria-label="Arm C for Incredulous questioning"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1/D.wav" aria-label="Arm D for Incredulous questioning"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
-      <article class="example" aria-labelledby="u3e7f52ab910cb042c6">
+
+      <article class="example" aria-labelledby="breeze-u91a6952fbe8771f85d">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="u3e7f52ab910cb042c6">Hesitant reflection</h4>
-          <p>A soft-spoken, contemplative male voice with a mellow and slightly breathy texture, speaking slowly and hesitantly with frequent pauses, conveying a pensive and uncertain mood.</p>
+            <h4 id="breeze-u91a6952fbe8771f85d">Sad</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A young adult female voice, high-pitched and bright, delivers a clear, fluent statement with a wry, self-deprecating tone, ending in a light laugh that underscores the playful, amused emotion.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/breeze/u91a6952fbe8771f85d/Original.wav" aria-label="Original recording for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/u3e7f52ab910cb042c6.wav"
-                   aria-label="Original recording for Hesitant reflection"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Hesitant reflection">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Sad">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/u3e7f52ab910cb042c6-a-r2.wav"
-                   aria-label="Arm A for Hesitant reflection"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/u3e7f52ab910cb042c6-b-r2.wav"
-                   aria-label="Arm B for Hesitant reflection"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/u3e7f52ab910cb042c6-c-r1a.wav"
-                   aria-label="Arm C for Hesitant reflection"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/u3e7f52ab910cb042c6-d-r2.wav"
-                   aria-label="Arm D for Hesitant reflection"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/breeze/u91a6952fbe8771f85d/R0.wav" aria-label="Baseline (R0) for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/u91a6952fbe8771f85d/A.wav" aria-label="Arm A for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/u91a6952fbe8771f85d/B.wav" aria-label="Arm B for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/u91a6952fbe8771f85d/C.wav" aria-label="Arm C for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/u91a6952fbe8771f85d/D.wav" aria-label="Arm D for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
-      <article class="example" aria-labelledby="uc7fcae13952ed298e1">
+
+      <article class="example" aria-labelledby="breeze-ufd1668e8884a6a7856">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="uc7fcae13952ed298e1">Incredulous questioning</h4>
-          <p>A young adult female voice, high-pitched and bright, delivers a fast-paced, fluent monologue with clear articulation and a questioning, dismissive tone. The speech is marked by a sense of incredulity and exasperation, conveyed through a slightly rushed rhythm and a thin vocal texture. The volume remains at a normal conversational level, but the energy is heightened, reflecting an expressive and opinionated personality. The accent is American English, and the overall delivery is direct and emotionally charged without resorting to whispering or extreme dynamics.</p>
+            <h4 id="breeze-ufd1668e8884a6a7856">Sympathetic</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A soft-spoken, introspective male voice delivering a gentle, reassuring message with a calm and sincere tone.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/breeze/ufd1668e8884a6a7856/Original.wav" aria-label="Original recording for Sympathetic"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/uc7fcae13952ed298e1.wav"
-                   aria-label="Original recording for Incredulous questioning"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Incredulous questioning">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Sympathetic">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1-a-r2.wav"
-                   aria-label="Arm A for Incredulous questioning"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R1b</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1-b-r1b.wav"
-                   aria-label="Arm B for Incredulous questioning"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R1b</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1-c-r1b.wav"
-                   aria-label="Arm C for Incredulous questioning"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/breeze/uc7fcae13952ed298e1-d-r2.wav"
-                   aria-label="Arm D for Incredulous questioning"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/breeze/ufd1668e8884a6a7856/R0.wav" aria-label="Baseline (R0) for Sympathetic"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/breeze/ufd1668e8884a6a7856/A.wav" aria-label="Arm A for Sympathetic"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/breeze/ufd1668e8884a6a7856/B.wav" aria-label="Arm B for Sympathetic"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/breeze/ufd1668e8884a6a7856/C.wav" aria-label="Arm C for Sympathetic"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/breeze/ufd1668e8884a6a7856/D.wav" aria-label="Arm D for Sympathetic"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
@@ -293,135 +228,66 @@
         <a href="#guide-cosyvoice3">View guide</a>
       </div>
       <div class="examples">
-      <article class="example" aria-labelledby="u1ad453b0724ab82992">
+      
+      <article class="example" aria-labelledby="cosyvoice3-ubf860836ae4d80883e">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="u1ad453b0724ab82992">Tearful confession</h4>
-          <p>A young adult male voice, high-pitched and wavering with emotion, delivers a slow, halting, and tearful monologue marked by frequent pauses, sobs, and a strained, nasal texture. The speech is soft, subdued, and muffled by crying, with low clarity and disfluent delivery, conveying deep sadness and vulnerability through a sorrowful, confessional tone.</p>
+            <h4 id="cosyvoice3-ubf860836ae4d80883e">Confused</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A high-pitched, bright female voice delivers a line with inquisitive and incredulous tone, expressing mild surprise and disbelief through clear, fluent speech at normal conversational volume and pace.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ubf860836ae4d80883e/Original.wav" aria-label="Original recording for Confused"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/u1ad453b0724ab82992.wav"
-                   aria-label="Original recording for Tearful confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Tearful confession">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Confused">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R1b</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1ad453b0724ab82992-a-r1b.wav"
-                   aria-label="Arm A for Tearful confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1ad453b0724ab82992-b-r2.wav"
-                   aria-label="Arm B for Tearful confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1ad453b0724ab82992-c-r1a.wav"
-                   aria-label="Arm C for Tearful confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1ad453b0724ab82992-d-r2.wav"
-                   aria-label="Arm D for Tearful confession"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ubf860836ae4d80883e/R0.wav" aria-label="Baseline (R0) for Confused"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ubf860836ae4d80883e/A.wav" aria-label="Arm A for Confused"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ubf860836ae4d80883e/B.wav" aria-label="Arm B for Confused"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ubf860836ae4d80883e/C.wav" aria-label="Arm C for Confused"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ubf860836ae4d80883e/D.wav" aria-label="Arm D for Confused"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
-      <article class="example" aria-labelledby="u0225491079f1d73743">
+
+      <article class="example" aria-labelledby="cosyvoice3-ub7b007a82c885e7a73">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="u0225491079f1d73743">From energetic to exasperated</h4>
-          <p>A young woman&#x27;s voice shifts from a fast-paced, high-pitched, and energetic delivery to a slow, soft, and breathy expression of exasperation.</p>
+            <h4 id="cosyvoice3-ub7b007a82c885e7a73">Sad</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A young woman&#x27;s voice, high-pitched and wavering, breaks with emotion as she speaks in a rushed, fragmented manner, her words blurred by crying and breathy pauses, conveying a sense of overwhelmed vulnerability.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ub7b007a82c885e7a73/Original.wav" aria-label="Original recording for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/u0225491079f1d73743.wav"
-                   aria-label="Original recording for From energetic to exasperated"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for From energetic to exasperated">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Sad">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u0225491079f1d73743-a-r2.wav"
-                   aria-label="Arm A for From energetic to exasperated"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u0225491079f1d73743-b-r1a.wav"
-                   aria-label="Arm B for From energetic to exasperated"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u0225491079f1d73743-c-r2.wav"
-                   aria-label="Arm C for From energetic to exasperated"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u0225491079f1d73743-d-r1a.wav"
-                   aria-label="Arm D for From energetic to exasperated"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ub7b007a82c885e7a73/R0.wav" aria-label="Baseline (R0) for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ub7b007a82c885e7a73/A.wav" aria-label="Arm A for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ub7b007a82c885e7a73/B.wav" aria-label="Arm B for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ub7b007a82c885e7a73/C.wav" aria-label="Arm C for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/ub7b007a82c885e7a73/D.wav" aria-label="Arm D for Sad"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
-      <article class="example" aria-labelledby="u1a64a1b54cc042e657">
+
+      <article class="example" aria-labelledby="cosyvoice3-u19c6661722ddd3069b">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="u1a64a1b54cc042e657">Quiet caution</h4>
-          <p>A young adult male speaks in a soft, breathy voice with a low pitch, delivering his words slowly and deliberately in a hushed, almost whispered tone. His speech is clear and fluent, marked by thoughtful pauses and a calm, pensive quality that conveys caution and reflection. The overall delivery is quiet and intimate, suggesting a sense of secrecy or careful consideration.</p>
+            <h4 id="cosyvoice3-u19c6661722ddd3069b">Angry</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A high-pitched, fast-talking female voice delivering a scolding with a sarcastic and exasperated tone, conveying annoyance and impatience.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/u19c6661722ddd3069b/Original.wav" aria-label="Original recording for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/u1a64a1b54cc042e657.wav"
-                   aria-label="Original recording for Quiet caution"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Quiet caution">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Angry">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1a64a1b54cc042e657-a-r2.wav"
-                   aria-label="Arm A for Quiet caution"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1a64a1b54cc042e657-b-r2.wav"
-                   aria-label="Arm B for Quiet caution"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1a64a1b54cc042e657-c-r2.wav"
-                   aria-label="Arm C for Quiet caution"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R1b</span></figcaption>
-            <audio controls preload="none" src="audio/cosyvoice3/u1a64a1b54cc042e657-d-r1b.wav"
-                   aria-label="Arm D for Quiet caution"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/u19c6661722ddd3069b/R0.wav" aria-label="Baseline (R0) for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/u19c6661722ddd3069b/A.wav" aria-label="Arm A for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/u19c6661722ddd3069b/B.wav" aria-label="Arm B for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/u19c6661722ddd3069b/C.wav" aria-label="Arm C for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/cosyvoice3/u19c6661722ddd3069b/D.wav" aria-label="Arm D for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
@@ -434,135 +300,66 @@
         <a href="#guide-indextts2">View guide</a>
       </div>
       <div class="examples">
-      <article class="example" aria-labelledby="u9576171b26b07bfc2a">
+      
+      <article class="example" aria-labelledby="indextts2-u66efd7f8441053ef34">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="u9576171b26b07bfc2a">Suspenseful narration</h4>
-          <p>A male voice with a high pitch and expressive, melodic intonation delivers a narrative in a clear, articulate, and moderately paced manner, conveying a sense of mystery and intrigue through a smooth, bright vocal texture and a subtly suspenseful tone.</p>
+            <h4 id="indextts2-u66efd7f8441053ef34">Angry</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A fast-talking, high-pitched male voice conveys exasperation and impatience, speaking with a bright, slightly strained texture and a rushed, insistent rhythm.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/indextts2/u66efd7f8441053ef34/Original.wav" aria-label="Original recording for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/u9576171b26b07bfc2a.wav"
-                   aria-label="Original recording for Suspenseful narration"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Suspenseful narration">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Angry">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u9576171b26b07bfc2a-a-r2.wav"
-                   aria-label="Arm A for Suspenseful narration"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u9576171b26b07bfc2a-b-r2.wav"
-                   aria-label="Arm B for Suspenseful narration"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u9576171b26b07bfc2a-c-r2.wav"
-                   aria-label="Arm C for Suspenseful narration"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u9576171b26b07bfc2a-d-r2.wav"
-                   aria-label="Arm D for Suspenseful narration"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/indextts2/u66efd7f8441053ef34/R0.wav" aria-label="Baseline (R0) for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/indextts2/u66efd7f8441053ef34/A.wav" aria-label="Arm A for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/indextts2/u66efd7f8441053ef34/B.wav" aria-label="Arm B for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/indextts2/u66efd7f8441053ef34/C.wav" aria-label="Arm C for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/indextts2/u66efd7f8441053ef34/D.wav" aria-label="Arm D for Angry"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
-      <article class="example" aria-labelledby="ucf959f4e0a9c58090a">
+
+      <article class="example" aria-labelledby="indextts2-u7ea7ea25d40c14a96c">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="ucf959f4e0a9c58090a">Amused anecdote</h4>
-          <p>A male speaker with a high-pitched, bright voice delivers a fast-paced, animated anecdote with frequent laughter and upward inflections, conveying amusement and cheerfulness.</p>
+            <h4 id="indextts2-u7ea7ea25d40c14a96c">Projected</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A high-pitched, energetic male voice with a bright and slightly strained texture, delivering lines in a fast-paced, loud, and highly expressive manner, conveying excitement and surprise through dynamic pitch and volume changes.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/indextts2/u7ea7ea25d40c14a96c/Original.wav" aria-label="Original recording for Projected"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/ucf959f4e0a9c58090a.wav"
-                   aria-label="Original recording for Amused anecdote"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Amused anecdote">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Projected">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/ucf959f4e0a9c58090a-a-r1a.wav"
-                   aria-label="Arm A for Amused anecdote"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/ucf959f4e0a9c58090a-b-r2.wav"
-                   aria-label="Arm B for Amused anecdote"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/ucf959f4e0a9c58090a-c-r1a.wav"
-                   aria-label="Arm C for Amused anecdote"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/ucf959f4e0a9c58090a-d-r2.wav"
-                   aria-label="Arm D for Amused anecdote"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/indextts2/u7ea7ea25d40c14a96c/R0.wav" aria-label="Baseline (R0) for Projected"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/indextts2/u7ea7ea25d40c14a96c/A.wav" aria-label="Arm A for Projected"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/indextts2/u7ea7ea25d40c14a96c/B.wav" aria-label="Arm B for Projected"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/indextts2/u7ea7ea25d40c14a96c/C.wav" aria-label="Arm C for Projected"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/indextts2/u7ea7ea25d40c14a96c/D.wav" aria-label="Arm D for Projected"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
-      <article class="example" aria-labelledby="u553b1cdc417d1590ed">
+
+      <article class="example" aria-labelledby="indextts2-ude09b41c38bd2e1655">
         <div class="example-intro">
           <div class="caption">
-          <h4 id="u553b1cdc417d1590ed">Rapid explanation</h4>
-          <p>A fast-talking young woman with a bright, high-pitched voice delivers a rapid-fire, slightly exasperated explanation.</p>
+            <h4 id="indextts2-ude09b41c38bd2e1655">Disgusted</h4>
+            <p class="caption-label">Target caption</p>
+            <p>A high-pitched, panicked male voice escalates in volume and speed, conveying a sense of urgent alarm.</p>
+          </div>
+          <figure class="audio-slot original"><figcaption><span>Original recording</span></figcaption><audio controls preload="none" src="audio/indextts2/ude09b41c38bd2e1655/Original.wav" aria-label="Original recording for Disgusted"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
         </div>
-          
-          <figure class="audio-slot original">
-            <figcaption><span>Original recording</span></figcaption>
-            <audio controls preload="none" src="audio/expresso/u553b1cdc417d1590ed.wav"
-                   aria-label="Original recording for Rapid explanation"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-        </div>
-        <div class="takes" role="group" aria-label="Synthesized takes for Rapid explanation">
-          <p class="takes-label">Synthesized takes</p>
+        <div class="takes" role="group" aria-label="Synthesized speech for Disgusted">
+          <p class="takes-label">Synthesized speech</p>
           <div class="takes-grid">
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm A</span><span class="take-stage">R1a</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u553b1cdc417d1590ed-a-r1a.wav"
-                   aria-label="Arm A for Rapid explanation"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm B</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u553b1cdc417d1590ed-b-r2.wav"
-                   aria-label="Arm B for Rapid explanation"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u553b1cdc417d1590ed-c-r2.wav"
-                   aria-label="Arm C for Rapid explanation"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
-          <figure class="audio-slot synthesized">
-            <figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption>
-            <audio controls preload="none" src="audio/indextts2/u553b1cdc417d1590ed-d-r2.wav"
-                   aria-label="Arm D for Rapid explanation"></audio>
-            <p class="audio-status" role="status" hidden>Audio file pending.</p>
-          </figure>
+          <figure class="audio-slot baseline"><figcaption><span>Baseline (R0)</span></figcaption><audio controls preload="none" src="audio/indextts2/ude09b41c38bd2e1655/R0.wav" aria-label="Baseline (R0) for Disgusted"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm A</span><span class="take-stage">R1a</span></figcaption><audio controls preload="none" src="audio/indextts2/ude09b41c38bd2e1655/A.wav" aria-label="Arm A for Disgusted"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm B</span><span class="take-stage">R1b</span></figcaption><audio controls preload="none" src="audio/indextts2/ude09b41c38bd2e1655/B.wav" aria-label="Arm B for Disgusted"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm C</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/indextts2/ude09b41c38bd2e1655/C.wav" aria-label="Arm C for Disgusted"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
+          <figure class="audio-slot synthesized"><figcaption><span>Arm D</span><span class="take-stage">R2</span></figcaption><audio controls preload="none" src="audio/indextts2/ude09b41c38bd2e1655/D.wav" aria-label="Arm D for Disgusted"></audio><p class="audio-status" role="status" hidden>Could not load audio.</p></figure>
           </div>
         </div>
       </article>
@@ -595,7 +392,6 @@
 
   <footer>
     <div class="wrap footer-inner">
-      <a href="data:text/csv;charset=utf-8,model%2Csample%2Cutterance_id%2Ccondition%2Cselected_take%2Coriginal_source_path%2Coriginal_web_path%2Csynthesized_source_path%2Csynthesized_web_path%0D%0ABreeze%20TTS%202%2CHushed%20confession%2Cufbfce2d925d6e48ea2%2CA%2Cr1a%2Cdataset%2Fclips%2Fufbfce2d925d6e48ea2.wav%2Caudio%2Fexpresso%2Fufbfce2d925d6e48ea2.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fbreeze%2Fufbfce2d925d6e48ea2%2FA%2Fr1a.wav%2Caudio%2Fbreeze%2Fufbfce2d925d6e48ea2-a-r1a.wav%0D%0ABreeze%20TTS%202%2CHushed%20confession%2Cufbfce2d925d6e48ea2%2CB%2Cr2%2Cdataset%2Fclips%2Fufbfce2d925d6e48ea2.wav%2Caudio%2Fexpresso%2Fufbfce2d925d6e48ea2.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fbreeze%2Fufbfce2d925d6e48ea2%2FB%2Fr2.wav%2Caudio%2Fbreeze%2Fufbfce2d925d6e48ea2-b-r2.wav%0D%0ABreeze%20TTS%202%2CHushed%20confession%2Cufbfce2d925d6e48ea2%2CC%2Cr1a%2Cdataset%2Fclips%2Fufbfce2d925d6e48ea2.wav%2Caudio%2Fexpresso%2Fufbfce2d925d6e48ea2.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fbreeze%2Fufbfce2d925d6e48ea2%2FA%2Fr1a.wav%2Caudio%2Fbreeze%2Fufbfce2d925d6e48ea2-c-r1a.wav%0D%0ABreeze%20TTS%202%2CHushed%20confession%2Cufbfce2d925d6e48ea2%2CD%2Cr2%2Cdataset%2Fclips%2Fufbfce2d925d6e48ea2.wav%2Caudio%2Fexpresso%2Fufbfce2d925d6e48ea2.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fbreeze%2Fufbfce2d925d6e48ea2%2FD%2Fr2.wav%2Caudio%2Fbreeze%2Fufbfce2d925d6e48ea2-d-r2.wav%0D%0ABreeze%20TTS%202%2CHesitant%20reflection%2Cu3e7f52ab910cb042c6%2CA%2Cr2%2Cdataset%2Fclips%2Fu3e7f52ab910cb042c6.wav%2Caudio%2Fexpresso%2Fu3e7f52ab910cb042c6.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Fbreeze%2Fu3e7f52ab910cb042c6%2FA%2Fr2.wav%2Caudio%2Fbreeze%2Fu3e7f52ab910cb042c6-a-r2.wav%0D%0ABreeze%20TTS%202%2CHesitant%20reflection%2Cu3e7f52ab910cb042c6%2CB%2Cr2%2Cdataset%2Fclips%2Fu3e7f52ab910cb042c6.wav%2Caudio%2Fexpresso%2Fu3e7f52ab910cb042c6.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Fbreeze%2Fu3e7f52ab910cb042c6%2FB%2Fr2.wav%2Caudio%2Fbreeze%2Fu3e7f52ab910cb042c6-b-r2.wav%0D%0ABreeze%20TTS%202%2CHesitant%20reflection%2Cu3e7f52ab910cb042c6%2CC%2Cr1a%2Cdataset%2Fclips%2Fu3e7f52ab910cb042c6.wav%2Caudio%2Fexpresso%2Fu3e7f52ab910cb042c6.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Fbreeze%2Fu3e7f52ab910cb042c6%2FA%2Fr1a.wav%2Caudio%2Fbreeze%2Fu3e7f52ab910cb042c6-c-r1a.wav%0D%0ABreeze%20TTS%202%2CHesitant%20reflection%2Cu3e7f52ab910cb042c6%2CD%2Cr2%2Cdataset%2Fclips%2Fu3e7f52ab910cb042c6.wav%2Caudio%2Fexpresso%2Fu3e7f52ab910cb042c6.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Fbreeze%2Fu3e7f52ab910cb042c6%2FD%2Fr2.wav%2Caudio%2Fbreeze%2Fu3e7f52ab910cb042c6-d-r2.wav%0D%0ABreeze%20TTS%202%2CIncredulous%20questioning%2Cuc7fcae13952ed298e1%2CA%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fuc7fcae13952ed298e1.wav%2Caudio%2Fexpresso%2Fuc7fcae13952ed298e1.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Fbreeze%2Fuc7fcae13952ed298e1%2FA%2Fr2.wav%2Caudio%2Fbreeze%2Fuc7fcae13952ed298e1-a-r2.wav%0D%0ABreeze%20TTS%202%2CIncredulous%20questioning%2Cuc7fcae13952ed298e1%2CB%2Cr1b%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fuc7fcae13952ed298e1.wav%2Caudio%2Fexpresso%2Fuc7fcae13952ed298e1.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Fbreeze%2Fuc7fcae13952ed298e1%2FB%2Fr1b.wav%2Caudio%2Fbreeze%2Fuc7fcae13952ed298e1-b-r1b.wav%0D%0ABreeze%20TTS%202%2CIncredulous%20questioning%2Cuc7fcae13952ed298e1%2CC%2Cr1b%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fuc7fcae13952ed298e1.wav%2Caudio%2Fexpresso%2Fuc7fcae13952ed298e1.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Fbreeze%2Fuc7fcae13952ed298e1%2FA%2Fr1b.wav%2Caudio%2Fbreeze%2Fuc7fcae13952ed298e1-c-r1b.wav%0D%0ABreeze%20TTS%202%2CIncredulous%20questioning%2Cuc7fcae13952ed298e1%2CD%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fuc7fcae13952ed298e1.wav%2Caudio%2Fexpresso%2Fuc7fcae13952ed298e1.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Fbreeze%2Fuc7fcae13952ed298e1%2FD%2Fr2.wav%2Caudio%2Fbreeze%2Fuc7fcae13952ed298e1-d-r2.wav%0D%0ACosyVoice3%2CTearful%20confession%2Cu1ad453b0724ab82992%2CA%2Cr1b%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1ad453b0724ab82992.wav%2Caudio%2Fexpresso%2Fu1ad453b0724ab82992.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fcosyvoice3%2Fu1ad453b0724ab82992%2FA%2Fr1b.wav%2Caudio%2Fcosyvoice3%2Fu1ad453b0724ab82992-a-r1b.wav%0D%0ACosyVoice3%2CTearful%20confession%2Cu1ad453b0724ab82992%2CB%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1ad453b0724ab82992.wav%2Caudio%2Fexpresso%2Fu1ad453b0724ab82992.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fcosyvoice3%2Fu1ad453b0724ab82992%2FB%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu1ad453b0724ab82992-b-r2.wav%0D%0ACosyVoice3%2CTearful%20confession%2Cu1ad453b0724ab82992%2CC%2Cr1a%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1ad453b0724ab82992.wav%2Caudio%2Fexpresso%2Fu1ad453b0724ab82992.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fcosyvoice3%2Fu1ad453b0724ab82992%2FA%2Fr1a.wav%2Caudio%2Fcosyvoice3%2Fu1ad453b0724ab82992-c-r1a.wav%0D%0ACosyVoice3%2CTearful%20confession%2Cu1ad453b0724ab82992%2CD%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1ad453b0724ab82992.wav%2Caudio%2Fexpresso%2Fu1ad453b0724ab82992.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_011%2Faudio%2Fcosyvoice3%2Fu1ad453b0724ab82992%2FD%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu1ad453b0724ab82992-d-r2.wav%0D%0ACosyVoice3%2CFrom%20energetic%20to%20exasperated%2Cu0225491079f1d73743%2CA%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu0225491079f1d73743.wav%2Caudio%2Fexpresso%2Fu0225491079f1d73743.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_008%2Faudio%2Fcosyvoice3%2Fu0225491079f1d73743%2FA%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu0225491079f1d73743-a-r2.wav%0D%0ACosyVoice3%2CFrom%20energetic%20to%20exasperated%2Cu0225491079f1d73743%2CB%2Cr1a%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu0225491079f1d73743.wav%2Caudio%2Fexpresso%2Fu0225491079f1d73743.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_008%2Faudio%2Fcosyvoice3%2Fu0225491079f1d73743%2FA%2Fr1a.wav%2Caudio%2Fcosyvoice3%2Fu0225491079f1d73743-b-r1a.wav%0D%0ACosyVoice3%2CFrom%20energetic%20to%20exasperated%2Cu0225491079f1d73743%2CC%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu0225491079f1d73743.wav%2Caudio%2Fexpresso%2Fu0225491079f1d73743.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_008%2Faudio%2Fcosyvoice3%2Fu0225491079f1d73743%2FC%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu0225491079f1d73743-c-r2.wav%0D%0ACosyVoice3%2CFrom%20energetic%20to%20exasperated%2Cu0225491079f1d73743%2CD%2Cr1a%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu0225491079f1d73743.wav%2Caudio%2Fexpresso%2Fu0225491079f1d73743.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_008%2Faudio%2Fcosyvoice3%2Fu0225491079f1d73743%2FA%2Fr1a.wav%2Caudio%2Fcosyvoice3%2Fu0225491079f1d73743-d-r1a.wav%0D%0ACosyVoice3%2CQuiet%20caution%2Cu1a64a1b54cc042e657%2CA%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1a64a1b54cc042e657.wav%2Caudio%2Fexpresso%2Fu1a64a1b54cc042e657.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_005%2Faudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657%2FA%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657-a-r2.wav%0D%0ACosyVoice3%2CQuiet%20caution%2Cu1a64a1b54cc042e657%2CB%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1a64a1b54cc042e657.wav%2Caudio%2Fexpresso%2Fu1a64a1b54cc042e657.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_005%2Faudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657%2FB%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657-b-r2.wav%0D%0ACosyVoice3%2CQuiet%20caution%2Cu1a64a1b54cc042e657%2CC%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1a64a1b54cc042e657.wav%2Caudio%2Fexpresso%2Fu1a64a1b54cc042e657.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_005%2Faudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657%2FC%2Fr2.wav%2Caudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657-c-r2.wav%0D%0ACosyVoice3%2CQuiet%20caution%2Cu1a64a1b54cc042e657%2CD%2Cr1b%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu1a64a1b54cc042e657.wav%2Caudio%2Fexpresso%2Fu1a64a1b54cc042e657.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_005%2Faudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657%2FB%2Fr1b.wav%2Caudio%2Fcosyvoice3%2Fu1a64a1b54cc042e657-d-r1b.wav%0D%0AIndexTTS2%2CSuspenseful%20narration%2Cu9576171b26b07bfc2a%2CA%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu9576171b26b07bfc2a.wav%2Caudio%2Fexpresso%2Fu9576171b26b07bfc2a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_013%2Faudio%2Findextts2%2Fu9576171b26b07bfc2a%2FA%2Fr2.wav%2Caudio%2Findextts2%2Fu9576171b26b07bfc2a-a-r2.wav%0D%0AIndexTTS2%2CSuspenseful%20narration%2Cu9576171b26b07bfc2a%2CB%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu9576171b26b07bfc2a.wav%2Caudio%2Fexpresso%2Fu9576171b26b07bfc2a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_013%2Faudio%2Findextts2%2Fu9576171b26b07bfc2a%2FB%2Fr2.wav%2Caudio%2Findextts2%2Fu9576171b26b07bfc2a-b-r2.wav%0D%0AIndexTTS2%2CSuspenseful%20narration%2Cu9576171b26b07bfc2a%2CC%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu9576171b26b07bfc2a.wav%2Caudio%2Fexpresso%2Fu9576171b26b07bfc2a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_013%2Faudio%2Findextts2%2Fu9576171b26b07bfc2a%2FC%2Fr2.wav%2Caudio%2Findextts2%2Fu9576171b26b07bfc2a-c-r2.wav%0D%0AIndexTTS2%2CSuspenseful%20narration%2Cu9576171b26b07bfc2a%2CD%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu9576171b26b07bfc2a.wav%2Caudio%2Fexpresso%2Fu9576171b26b07bfc2a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_013%2Faudio%2Findextts2%2Fu9576171b26b07bfc2a%2FD%2Fr2.wav%2Caudio%2Findextts2%2Fu9576171b26b07bfc2a-d-r2.wav%0D%0AIndexTTS2%2CAmused%20anecdote%2Cucf959f4e0a9c58090a%2CA%2Cr1a%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fucf959f4e0a9c58090a.wav%2Caudio%2Fexpresso%2Fucf959f4e0a9c58090a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Findextts2%2Fucf959f4e0a9c58090a%2FA%2Fr1a.wav%2Caudio%2Findextts2%2Fucf959f4e0a9c58090a-a-r1a.wav%0D%0AIndexTTS2%2CAmused%20anecdote%2Cucf959f4e0a9c58090a%2CB%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fucf959f4e0a9c58090a.wav%2Caudio%2Fexpresso%2Fucf959f4e0a9c58090a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Findextts2%2Fucf959f4e0a9c58090a%2FB%2Fr2.wav%2Caudio%2Findextts2%2Fucf959f4e0a9c58090a-b-r2.wav%0D%0AIndexTTS2%2CAmused%20anecdote%2Cucf959f4e0a9c58090a%2CC%2Cr1a%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fucf959f4e0a9c58090a.wav%2Caudio%2Fexpresso%2Fucf959f4e0a9c58090a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Findextts2%2Fucf959f4e0a9c58090a%2FA%2Fr1a.wav%2Caudio%2Findextts2%2Fucf959f4e0a9c58090a-c-r1a.wav%0D%0AIndexTTS2%2CAmused%20anecdote%2Cucf959f4e0a9c58090a%2CD%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fucf959f4e0a9c58090a.wav%2Caudio%2Fexpresso%2Fucf959f4e0a9c58090a.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_004%2Faudio%2Findextts2%2Fucf959f4e0a9c58090a%2FD%2Fr2.wav%2Caudio%2Findextts2%2Fucf959f4e0a9c58090a-d-r2.wav%0D%0AIndexTTS2%2CRapid%20explanation%2Cu553b1cdc417d1590ed%2CA%2Cr1a%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu553b1cdc417d1590ed.wav%2Caudio%2Fexpresso%2Fu553b1cdc417d1590ed.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Findextts2%2Fu553b1cdc417d1590ed%2FA%2Fr1a.wav%2Caudio%2Findextts2%2Fu553b1cdc417d1590ed-a-r1a.wav%0D%0AIndexTTS2%2CRapid%20explanation%2Cu553b1cdc417d1590ed%2CB%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu553b1cdc417d1590ed.wav%2Caudio%2Fexpresso%2Fu553b1cdc417d1590ed.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Findextts2%2Fu553b1cdc417d1590ed%2FB%2Fr2.wav%2Caudio%2Findextts2%2Fu553b1cdc417d1590ed-b-r2.wav%0D%0AIndexTTS2%2CRapid%20explanation%2Cu553b1cdc417d1590ed%2CC%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu553b1cdc417d1590ed.wav%2Caudio%2Fexpresso%2Fu553b1cdc417d1590ed.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Findextts2%2Fu553b1cdc417d1590ed%2FC%2Fr2.wav%2Caudio%2Findextts2%2Fu553b1cdc417d1590ed-c-r2.wav%0D%0AIndexTTS2%2CRapid%20explanation%2Cu553b1cdc417d1590ed%2CD%2Cr2%2Cruns%2Fexpresso_final%2Fdataset%2Fclips%2Fu553b1cdc417d1590ed.wav%2Caudio%2Fexpresso%2Fu553b1cdc417d1590ed.wav%2Cruns%2Fexpresso_final%2Fgroups%2Fgroup_014%2Faudio%2Findextts2%2Fu553b1cdc417d1590ed%2FD%2Fr2.wav%2Caudio%2Findextts2%2Fu553b1cdc417d1590ed-d-r2.wav%0D%0A" download="audio-file-map.csv">Download audio file map</a>
       <a href="#samples">Back to speech samples</a>
     </div>
   </footer>
